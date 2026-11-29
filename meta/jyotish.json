@@ -1,0 +1,20 @@
+{
+  "id": "jyotish",
+  "name": "Jyotish (Vedic Astrology)",
+  "description": "Glossary for Indian/Vedic astrology (Jyotish), covering grahas, rashis, bhavas, nakshatras, vargas, dashas, yogas, doshas, and Panchanga terms. Translations follow the astrology-specific sense; enable it only when reading Jyotish content, because common words such as house, sign, lord, and yoga are rendered in their astrological meaning.",
+  "author": "WangYilun998",
+  "glossary": "jyotish",
+  "langs": [
+    "zh-CN"
+  ],
+  "i18ns": {
+    "zh-CN": {
+      "name": "印度占星（吠陀占星）",
+      "description": "印度占星（Jyotish）术语库，涵盖九曜、十二星座、十二宫、二十七宿、十六分盘、大运、瑜伽格局、煞与五要素历等术语。译名按印度占星语境处理；因 house、sign、lord、yoga 等常用词在此按占星义翻译，建议仅在阅读印占内容时启用。"
+    },
+    "en": {
+      "name": "Jyotish (Vedic Astrology)",
+      "description": "Glossary for Indian/Vedic astrology (Jyotish), covering grahas, rashis, bhavas, nakshatras, vargas, dashas, yogas, doshas, and Panchanga terms."
+    }
+  }
+}
