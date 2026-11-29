@@ -1,0 +1,558 @@
+source,target,tgt_lng
+Jyotish,印度占星,zh-CN
+Jyotisha,印度占星学,zh-CN
+Vedic Astrology,吠陀占星,zh-CN
+Indian Astrology,印度占星,zh-CN
+Sidereal Zodiac,恒星黄道,zh-CN
+Tropical Zodiac,回归黄道,zh-CN
+Nirayana,恒星黄道,zh-CN
+Sayana,回归黄道,zh-CN
+Ayanamsa,岁差校正,zh-CN
+Lahiri Ayanamsa,拉希里岁差,zh-CN
+Precession,岁差,zh-CN
+Zodiac,黄道带,zh-CN
+Ecliptic,黄道,zh-CN
+Ephemeris,星历表,zh-CN
+Kundali,命盘,zh-CN
+Kundli,命盘,zh-CN
+Janma Kundali,出生命盘,zh-CN
+Birth Chart,出生盘,zh-CN
+Natal Chart,本命盘,zh-CN
+Rashi Chakra,星座盘,zh-CN
+Navamsa Chakra,九分盘,zh-CN
+Sudarshana Chakra,妙见轮,zh-CN
+Bhava Chalit,宫位调整盘,zh-CN
+Bhava Madhya,宫位中心,zh-CN
+Bhava Sandhi,宫位交界,zh-CN
+Sandhi,交界,zh-CN
+Gandanta,端点危险区,zh-CN
+Ascendant,上升,zh-CN
+Descendant,下降,zh-CN
+Midheaven,天顶,zh-CN
+Imum Coeli,天底,zh-CN
+House System,分宫制,zh-CN
+Whole Sign Houses,整宫制,zh-CN
+Equal House System,等宫制,zh-CN
+Placidus House System,普拉西德分宫制,zh-CN
+Graha,星曜,zh-CN
+Nava Graha,九曜,zh-CN
+Planet,行星,zh-CN
+Sun,太阳,zh-CN
+Moon,月亮,zh-CN
+Mars,火星,zh-CN
+Mercury,水星,zh-CN
+Jupiter,木星,zh-CN
+Venus,金星,zh-CN
+Saturn,土星,zh-CN
+Rahu,罗睺,zh-CN
+Ketu,计都,zh-CN
+Surya,太阳,zh-CN
+Chandra,月亮,zh-CN
+Mangala,火星,zh-CN
+Budha,水星,zh-CN
+Guru,木星,zh-CN
+Brihaspati,木星,zh-CN
+Shukra,金星,zh-CN
+Shani,土星,zh-CN
+Ravi,太阳,zh-CN
+Soma,月亮,zh-CN
+Kuja,火星,zh-CN
+Angaraka,火星,zh-CN
+Manda,土星,zh-CN
+Chaya Graha,阴影星,zh-CN
+Upagraha,副星,zh-CN
+Gulika,古利卡,zh-CN
+Mandi,曼迪,zh-CN
+Dhuma,杜玛,zh-CN
+Vyatipata,维亚提帕塔,zh-CN
+Parivesha,帕里维沙,zh-CN
+Indrachapa,因德拉查帕,zh-CN
+Upaketu,乌帕计都,zh-CN
+Graha Yuddha,星曜交战,zh-CN
+Yuti,合相,zh-CN
+Conjunction,合相,zh-CN
+Opposition,对分相,zh-CN
+Trine,三分相,zh-CN
+Square,四分相,zh-CN
+Sextile,六分相,zh-CN
+Aspect,相位,zh-CN
+Drishti,相位,zh-CN
+Graha Drishti,星曜相位,zh-CN
+Rashi Drishti,星座相位,zh-CN
+Argala,干涉,zh-CN
+Virodhargala,反干涉,zh-CN
+Papa Argala,煞星干涉,zh-CN
+Subha Argala,吉星干涉,zh-CN
+Rashi,星座,zh-CN
+Sign,星座,zh-CN
+Zodiac Sign,星座,zh-CN
+Aries,白羊座,zh-CN
+Taurus,金牛座,zh-CN
+Gemini,双子座,zh-CN
+Cancer,巨蟹座,zh-CN
+Leo,狮子座,zh-CN
+Virgo,处女座,zh-CN
+Libra,天秤座,zh-CN
+Scorpio,天蝎座,zh-CN
+Sagittarius,射手座,zh-CN
+Capricorn,摩羯座,zh-CN
+Aquarius,水瓶座,zh-CN
+Pisces,双鱼座,zh-CN
+Mesha,白羊座,zh-CN
+Vrishabha,金牛座,zh-CN
+Mithuna,双子座,zh-CN
+Karka,巨蟹座,zh-CN
+Simha,狮子座,zh-CN
+Kanya,处女座,zh-CN
+Tula,天秤座,zh-CN
+Vrishchika,天蝎座,zh-CN
+Dhanu,射手座,zh-CN
+Makara,摩羯座,zh-CN
+Kumbha,水瓶座,zh-CN
+Meena,双鱼座,zh-CN
+Movable Sign,本位星座,zh-CN
+Fixed Sign,固定星座,zh-CN
+Dual Sign,变动星座,zh-CN
+Fire Sign,火象星座,zh-CN
+Earth Sign,土象星座,zh-CN
+Air Sign,风象星座,zh-CN
+Water Sign,水象星座,zh-CN
+Male Sign,阳性星座,zh-CN
+Female Sign,阴性星座,zh-CN
+Benefic,吉星,zh-CN
+Malefic,煞星,zh-CN
+Neutral Planet,中性星,zh-CN
+Bhava,宫位,zh-CN
+House,宫位,zh-CN
+Kshetra,宫位,zh-CN
+Sthana,宫位,zh-CN
+First House,第1宫,zh-CN
+Second House,第2宫,zh-CN
+Third House,第3宫,zh-CN
+Fourth House,第4宫,zh-CN
+Fifth House,第5宫,zh-CN
+Sixth House,第6宫,zh-CN
+Seventh House,第7宫,zh-CN
+Eighth House,第8宫,zh-CN
+Ninth House,第9宫,zh-CN
+Tenth House,第10宫,zh-CN
+Eleventh House,第11宫,zh-CN
+Twelfth House,第12宫,zh-CN
+1st House,第1宫,zh-CN
+2nd House,第2宫,zh-CN
+3rd House,第3宫,zh-CN
+4th House,第4宫,zh-CN
+5th House,第5宫,zh-CN
+6th House,第6宫,zh-CN
+7th House,第7宫,zh-CN
+8th House,第8宫,zh-CN
+9th House,第9宫,zh-CN
+10th House,第10宫,zh-CN
+11th House,第11宫,zh-CN
+12th House,第12宫,zh-CN
+1st Lord,第1宫主星,zh-CN
+1st House Lord,第1宫主星,zh-CN
+Lord of the 1st House,第1宫主星,zh-CN
+2nd Lord,第2宫主星,zh-CN
+2nd House Lord,第2宫主星,zh-CN
+Lord of the 2nd House,第2宫主星,zh-CN
+3rd Lord,第3宫主星,zh-CN
+3rd House Lord,第3宫主星,zh-CN
+Lord of the 3rd House,第3宫主星,zh-CN
+4th Lord,第4宫主星,zh-CN
+4th House Lord,第4宫主星,zh-CN
+Lord of the 4th House,第4宫主星,zh-CN
+5th Lord,第5宫主星,zh-CN
+5th House Lord,第5宫主星,zh-CN
+Lord of the 5th House,第5宫主星,zh-CN
+6th Lord,第6宫主星,zh-CN
+6th House Lord,第6宫主星,zh-CN
+Lord of the 6th House,第6宫主星,zh-CN
+7th Lord,第7宫主星,zh-CN
+7th House Lord,第7宫主星,zh-CN
+Lord of the 7th House,第7宫主星,zh-CN
+8th Lord,第8宫主星,zh-CN
+8th House Lord,第8宫主星,zh-CN
+Lord of the 8th House,第8宫主星,zh-CN
+9th Lord,第9宫主星,zh-CN
+9th House Lord,第9宫主星,zh-CN
+Lord of the 9th House,第9宫主星,zh-CN
+10th Lord,第10宫主星,zh-CN
+10th House Lord,第10宫主星,zh-CN
+Lord of the 10th House,第10宫主星,zh-CN
+11th Lord,第11宫主星,zh-CN
+11th House Lord,第11宫主星,zh-CN
+Lord of the 11th House,第11宫主星,zh-CN
+12th Lord,第12宫主星,zh-CN
+12th House Lord,第12宫主星,zh-CN
+Lord of the 12th House,第12宫主星,zh-CN
+House Lord,宫主星,zh-CN
+Lord of the House,宫主星,zh-CN
+Bhava Lord,宫主星,zh-CN
+Bhava Pati,宫主星,zh-CN
+Bhavadhipati,宫主星,zh-CN
+Bhavesha,宫主星,zh-CN
+House Ruler,宫主星,zh-CN
+Sign Ruler,星座主星,zh-CN
+Ascendant Lord,命主星,zh-CN
+Lord of the Ascendant,命主星,zh-CN
+Lagnesha,命主星,zh-CN
+Kendra Lord,四正宫主星,zh-CN
+Trikona Lord,三分宫主星,zh-CN
+Dusthana Lord,凶宫主星,zh-CN
+Star Lord,宿主星,zh-CN
+Nakshatra Ruler,宿主星,zh-CN
+Sub Lord,次主星,zh-CN
+Bhava Karaka,宫位指示星,zh-CN
+House Significator,宫位指示星,zh-CN
+House Cusp,宫头,zh-CN
+House Division,分宫制,zh-CN
+Tanu Bhava,命宫,zh-CN
+Dhana Bhava,财帛宫,zh-CN
+Sahaja Bhava,兄弟宫,zh-CN
+Sukha Bhava,田宅宫,zh-CN
+Putra Bhava,子女宫,zh-CN
+Ari Bhava,疾厄宫,zh-CN
+Kalatra Bhava,夫妻宫,zh-CN
+Ayur Bhava,寿宫,zh-CN
+Dharma Bhava,福德宫,zh-CN
+Karma Bhava,事业宫,zh-CN
+Labha Bhava,利益宫,zh-CN
+Vyaya Bhava,解脱宫,zh-CN
+Kendra,四正宫,zh-CN
+Trikona,三分宫,zh-CN
+Dusthana,凶宫,zh-CN
+Upachaya,成长宫,zh-CN
+Apoklima,弱宫,zh-CN
+Panaphara,随后宫,zh-CN
+Maraka,致死星,zh-CN
+Badhaka,障碍星,zh-CN
+Yogakaraka,瑜伽主星,zh-CN
+Raja Yoga Karaka,王者瑜伽星,zh-CN
+Karaka,指示星,zh-CN
+Atmakaraka,灵魂指示星,zh-CN
+Amatyakaraka,事业指示星,zh-CN
+Bhratrikaraka,兄弟指示星,zh-CN
+Matrikaraka,母亲指示星,zh-CN
+Putrakaraka,子女指示星,zh-CN
+Gnatikaraka,亲属指示星,zh-CN
+Darakaraka,配偶指示星,zh-CN
+Chara Karaka,变动指示星,zh-CN
+Arudha Lagna,显现上升,zh-CN
+Upapada Lagna,婚姻上升,zh-CN
+Arudha Pada,显现宫,zh-CN
+Bhavat Bhavam,宫位互推,zh-CN
+Bhagyodaya,好运开端,zh-CN
+Dhana,财富,zh-CN
+Labha,利益,zh-CN
+Sukha,安乐,zh-CN
+Putra,子女,zh-CN
+Kalatra,配偶,zh-CN
+Ayur,寿命,zh-CN
+Dharma,正法,zh-CN
+Moksha,解脱,zh-CN
+Artha,财富,zh-CN
+Kama,欲望,zh-CN
+Purushartha,人生四目标,zh-CN
+Lord,主星,zh-CN
+Sign Lord,星座主星,zh-CN
+Rashi Lord,星座主星,zh-CN
+Lagna Lord,命主星,zh-CN
+Lagnesh,命主星,zh-CN
+Janma Rashi,出生星座,zh-CN
+Moon Sign,月亮星座,zh-CN
+Sun Sign,太阳星座,zh-CN
+Birth Star,出生星宿,zh-CN
+Purva Punya,前世福报,zh-CN
+Papa,煞星,zh-CN
+Punya,福报,zh-CN
+Shubha,吉,zh-CN
+Ashubha,不吉,zh-CN
+Krura,凶星,zh-CN
+Saumya,吉星,zh-CN
+Atma,灵魂,zh-CN
+Karma,业力,zh-CN
+Maya,幻象,zh-CN
+Yogini,瑜伽尼,zh-CN
+Kuta,合婚项,zh-CN
+Nakshatra,星宿,zh-CN
+Nakshatra Pada,宿分,zh-CN
+Pada,宿步,zh-CN
+Nakshatra Lord,宿主星,zh-CN
+Janma Nakshatra,出生星宿,zh-CN
+Moon Nakshatra,月亮星宿,zh-CN
+Abhijit,阿毗吉特宿,zh-CN
+Navatara Chakra,九宿轮,zh-CN
+Tarabala,宿力,zh-CN
+Chandrabala,月力,zh-CN
+Ashwini,阿什维尼宿,zh-CN
+Bharani,婆罗尼宿,zh-CN
+Krittika,克里提卡宿,zh-CN
+Rohini,罗希尼宿,zh-CN
+Mrigashira,姆里加希拉宿,zh-CN
+Ardra,阿德拉宿,zh-CN
+Punarvasu,普纳尔瓦苏宿,zh-CN
+Pushya,普什亚宿,zh-CN
+Ashlesha,阿什雷沙宿,zh-CN
+Magha,玛伽宿,zh-CN
+Purva Phalguni,前法尔古尼宿,zh-CN
+Uttara Phalguni,后法尔古尼宿,zh-CN
+Hasta,哈斯塔宿,zh-CN
+Chitra,奇特拉宿,zh-CN
+Swati,斯瓦蒂宿,zh-CN
+Vishakha,毗沙迦宿,zh-CN
+Anuradha,阿努拉达宿,zh-CN
+Jyeshtha,杰耶什塔宿,zh-CN
+Mula,穆拉宿,zh-CN
+Purva Ashadha,前阿沙达宿,zh-CN
+Uttara Ashadha,后阿沙达宿,zh-CN
+Shravana,什拉瓦纳宿,zh-CN
+Dhanishta,达尼什塔宿,zh-CN
+Shatabhisha,沙塔比沙宿,zh-CN
+Purva Bhadrapada,前巴德拉帕达宿,zh-CN
+Uttara Bhadrapada,后巴德拉帕达宿,zh-CN
+Revati,雷瓦蒂宿,zh-CN
+Exaltation,擢升,zh-CN
+Uchcha,擢升,zh-CN
+Debilitation,落陷,zh-CN
+Neecha,落陷,zh-CN
+Moolatrikona,本宫,zh-CN
+Swakshetra,自宫,zh-CN
+Own Sign,本宫,zh-CN
+Friendly Sign,友宫,zh-CN
+Enemy Sign,敌宫,zh-CN
+Neutral Sign,中性宫,zh-CN
+Adhi Mitra,极友,zh-CN
+Mitra,友,zh-CN
+Sama,中性,zh-CN
+Shatru,敌,zh-CN
+Adhi Shatru,极敌,zh-CN
+Retrograde,逆行,zh-CN
+Vakri,逆行,zh-CN
+Anuvakri,逆入前宫,zh-CN
+Direct,顺行,zh-CN
+Margi,顺行,zh-CN
+Stationary,留,zh-CN
+Combustion,燃烧,zh-CN
+Asta,燃烧,zh-CN
+Astangata,燃烧,zh-CN
+Planetary War,星曜交战,zh-CN
+Digbala,方位力量,zh-CN
+Kendradi Bala,四正力量,zh-CN
+Sthana Bala,位置力量,zh-CN
+Kala Bala,时间力量,zh-CN
+Cheshta Bala,运动力量,zh-CN
+Naisargika Bala,自然力量,zh-CN
+Drik Bala,相位力量,zh-CN
+Shadbala,六力,zh-CN
+Bhava Bala,宫位力量,zh-CN
+Vimsopaka Bala,二十分力,zh-CN
+Saptavargaja Bala,七分盘力量,zh-CN
+Ojhayugma Bala,阴阳力量,zh-CN
+Paksha Bala,月相力量,zh-CN
+Tribhaga Bala,时段力量,zh-CN
+Ishta Phala,吉果,zh-CN
+Kashta Phala,凶果,zh-CN
+Avastha,状态,zh-CN
+Baladi Avastha,年龄状态,zh-CN
+Deeptadi Avastha,光度状态,zh-CN
+Jagradadi Avastha,觉醒状态,zh-CN
+Lajjitadi Avastha,羞惭状态,zh-CN
+Shayanadi Avastha,卧姿状态,zh-CN
+Vargottama,分盘同宫,zh-CN
+Pushkara Navamsa,莲花九分盘,zh-CN
+Pushkara Bhaga,莲花度数,zh-CN
+Mrityu Bhaga,死亡度数,zh-CN
+Arishta,凶险,zh-CN
+Balarishta,童年凶险,zh-CN
+Kartari,相夹,zh-CN
+Kartari Yoga,剪刀瑜伽,zh-CN
+Papakartari Yoga,煞星剪刀瑜伽,zh-CN
+Subhakartari Yoga,吉星剪刀瑜伽,zh-CN
+Parivartana,互换宫位,zh-CN
+Parivartana Yoga,互换瑜伽,zh-CN
+Bala,力量,zh-CN
+Phala,果报,zh-CN
+Varga,分盘,zh-CN
+Divisional Chart,分盘,zh-CN
+Amsa,分,zh-CN
+Shodasavarga,十六分盘,zh-CN
+Shadvarga,六分盘,zh-CN
+Saptavarga,七分盘,zh-CN
+Dashavarga,十分盘,zh-CN
+D1,本命盘,zh-CN
+Rashi Chart,本命盘,zh-CN
+D2,二分盘,zh-CN
+Hora Chart,二分盘,zh-CN
+D3,三分盘,zh-CN
+Drekkana,三分盘,zh-CN
+D4,四分盘,zh-CN
+Chaturthamsa,四分盘,zh-CN
+D7,七分盘,zh-CN
+Saptamsa,七分盘,zh-CN
+D9,九分盘,zh-CN
+Navamsa,九分盘,zh-CN
+D10,十分盘,zh-CN
+Dasamsa,十分盘,zh-CN
+D12,十二分盘,zh-CN
+Dwadasamsa,十二分盘,zh-CN
+D16,十六分盘,zh-CN
+Shodasamsa,十六分盘,zh-CN
+D20,二十分盘,zh-CN
+Vimsamsa,二十分盘,zh-CN
+D24,二十四分盘,zh-CN
+Chaturvimsamsa,二十四分盘,zh-CN
+D27,二十七分盘,zh-CN
+Saptavimsamsa,二十七分盘,zh-CN
+D30,三十分盘,zh-CN
+Trimsamsa,三十分盘,zh-CN
+D40,四十分盘,zh-CN
+Khavedamsa,四十分盘,zh-CN
+D45,四十五分盘,zh-CN
+Akshavedamsa,四十五分盘,zh-CN
+D60,六十分盘,zh-CN
+Shashtiamsa,六十分盘,zh-CN
+Dasha,大运,zh-CN
+Mahadasha,大运,zh-CN
+Antardasha,中运,zh-CN
+Bhukti,中运,zh-CN
+Pratyantardasha,小运,zh-CN
+Sookshma Dasha,细运,zh-CN
+Prana Dasha,命气运,zh-CN
+Vimshottari Dasha,毗姆索塔里大运,zh-CN
+Ashtottari Dasha,一百零八年大运,zh-CN
+Yogini Dasha,瑜伽尼大运,zh-CN
+Chara Dasha,变动大运,zh-CN
+Narayana Dasha,那罗延大运,zh-CN
+Kalachakra Dasha,时轮大运,zh-CN
+Dasha Chidra,大运交界,zh-CN
+Gochara,行运,zh-CN
+Transit,行运,zh-CN
+Sade Sati,萨德萨蒂,zh-CN
+Ashtama Shani,第八宫土星,zh-CN
+Kantaka Shani,阻碍土星,zh-CN
+Saturn Return,土星回归,zh-CN
+Varshaphala,年运盘,zh-CN
+Tajika,塔吉卡,zh-CN
+Muntha,蒙塔,zh-CN
+Prashna,卜卦,zh-CN
+Nadi Astrology,纳迪占星,zh-CN
+KP Astrology,KP 占星,zh-CN
+Krishnamurti Paddhati,克里希那穆提占星体系,zh-CN
+Sub-lord,次主星,zh-CN
+Ruling Planets,主宰行星,zh-CN
+Yoga,格局,zh-CN
+Yogas,格局,zh-CN
+Raja Yoga,王者瑜伽,zh-CN
+Dhana Yoga,财富瑜伽,zh-CN
+Pancha Mahapurusha Yoga,五大人瑜伽,zh-CN
+Gaja Kesari Yoga,象狮瑜伽,zh-CN
+Kemadruma Yoga,孤月瑜伽,zh-CN
+Sunapha Yoga,月前瑜伽,zh-CN
+Anapha Yoga,月后瑜伽,zh-CN
+Durudhara Yoga,双月瑜伽,zh-CN
+Viparita Raja Yoga,逆转王者瑜伽,zh-CN
+Harsha Yoga,喜悦瑜伽,zh-CN
+Sarala Yoga,正直瑜伽,zh-CN
+Vimala Yoga,清净瑜伽,zh-CN
+Neecha Bhanga,落陷解除,zh-CN
+Neecha Bhanga Raja Yoga,落陷解除王者瑜伽,zh-CN
+Amala Yoga,无瑕瑜伽,zh-CN
+Chamara Yoga,拂尘瑜伽,zh-CN
+Shankha Yoga,海螺瑜伽,zh-CN
+Bheri Yoga,鼓瑜伽,zh-CN
+Parijata Yoga,珊瑚树瑜伽,zh-CN
+Kahala Yoga,号角瑜伽,zh-CN
+Lakshmi Yoga,拉克希米瑜伽,zh-CN
+Saraswati Yoga,辩才天女瑜伽,zh-CN
+Budha-Aditya Yoga,水日瑜伽,zh-CN
+Chandra-Mangala Yoga,月火瑜伽,zh-CN
+Guru-Chandala Yoga,木罗睺瑜伽,zh-CN
+Kala Sarpa Yoga,蛇煞,zh-CN
+Sakata Yoga,车轮瑜伽,zh-CN
+Daridra Yoga,贫穷瑜伽,zh-CN
+Angarak Yoga,火星罗睺瑜伽,zh-CN
+Shrapit Yoga,诅咒瑜伽,zh-CN
+Grahan Yoga,食相瑜伽,zh-CN
+Vish Yoga,毒瑜伽,zh-CN
+Akriti Yoga,形态瑜伽,zh-CN
+Nabhash Yoga,天象瑜伽,zh-CN
+Sankhya Yoga,数瑜伽,zh-CN
+Dosha,煞,zh-CN
+Mangal Dosha,火星煞,zh-CN
+Kuja Dosha,火星煞,zh-CN
+Kaal Sarp Dosha,蛇煞,zh-CN
+Grahan Dosha,食相煞,zh-CN
+Guru Chandal Dosha,木罗睺煞,zh-CN
+Guru Chandal,木罗睺煞,zh-CN
+Pitru Dosha,祖先煞,zh-CN
+Nadi Dosha,经脉煞,zh-CN
+Bhakoot Dosha,宫位煞,zh-CN
+Guna Milan,八项合婚,zh-CN
+Ashtakoot,八项合婚,zh-CN
+Varna,种姓,zh-CN
+Vashya,吸引,zh-CN
+Tara,宿缘,zh-CN
+Yoni,动物,zh-CN
+Graha Maitri,星曜友情,zh-CN
+Gana,性情,zh-CN
+Bhakoot,宫位,zh-CN
+Nadi,经脉,zh-CN
+Manglik,火星煞者,zh-CN
+Kundli Milan,合盘,zh-CN
+Panchanga,五要素历,zh-CN
+Tithi,月相日,zh-CN
+Karana,半日,zh-CN
+Vara,星期,zh-CN
+Nitya Yoga,日常瑜伽,zh-CN
+Muhurta,择时,zh-CN
+Hora,时辰,zh-CN
+Choghadiya,乔加迪亚,zh-CN
+Rahu Kala,罗睺时,zh-CN
+Gulika Kala,古利卡时,zh-CN
+Yamaganda,阎摩时,zh-CN
+Abhijit Muhurta,阿比吉特吉时,zh-CN
+Brahma Muhurta,梵天时,zh-CN
+Amavasya,晦日,zh-CN
+Purnima,望日,zh-CN
+Ekadashi,十一日,zh-CN
+Sankranti,太阳过宫,zh-CN
+Grahan,食,zh-CN
+Surya Grahan,日食,zh-CN
+Chandra Grahan,月食,zh-CN
+Paksha,半月,zh-CN
+Shukla Paksha,白半月,zh-CN
+Krishna Paksha,黑半月,zh-CN
+Uttarayana,北行,zh-CN
+Dakshinayana,南行,zh-CN
+Ritu,季节,zh-CN
+Graha Shanti,星曜息灾,zh-CN
+Mantra,咒语,zh-CN
+Yantra,符图,zh-CN
+Rudraksha,金刚菩提子,zh-CN
+Ratna,宝石,zh-CN
+Daan,布施,zh-CN
+Puja,祈福仪式,zh-CN
+Homa,火供,zh-CN
+Upaye,解厄法,zh-CN
+Brihat Parashara Hora Shastra,《大帕拉沙罗占星学》（BPHS）,zh-CN
+BPHS,《大帕拉沙罗占星学》（BPHS）,zh-CN
+Brihat Jataka,《大生辰学》（Brihat Jataka）,zh-CN
+Phaladeepika,《果报明灯》（Phaladeepika）,zh-CN
+Saravali,《萨罗瓦利》（Saravali）,zh-CN
+Hora Sara,《时辰精要》（Hora Sara）,zh-CN
+Jaimini Sutras,《贾米尼经》（Jaimini Sutras）,zh-CN
+Uttara Kalamrita,《后时机密》（Uttara Kalamrita）,zh-CN
+Sarvartha Chintamani,《万义如意珠》（Sarvartha Chintamani）,zh-CN
+Brihat Samhita,《广博集》（Brihat Samhita）,zh-CN
+Prasna Marga,《问事之道》（Prasna Marga）,zh-CN
+Muhurta Chintamani,《择时如意珠》（Muhurta Chintamani）,zh-CN
+Sanketa Nidhi,《征象宝库》（Sanketa Nidhi）,zh-CN
+Bhrigu Samhita,《婆利古集》（Bhrigu Samhita）,zh-CN
+Laghu Parashari,《小帕拉沙罗》（Laghu Parashari）,zh-CN
+Chamatkar Chintamani,《奇应如意珠》（Chamatkar Chintamani）,zh-CN
+Jataka Tattva,《本命真义》（Jataka Tattva）,zh-CN
+Hora Ratnam,《时辰宝典》（Hora Ratnam）,zh-CN
+Tajika Neelakanthi,《塔吉卡尼拉坎提》（Tajika Neelakanthi）,zh-CN
+Surya Siddhanta,《太阳悉檀多》（Surya Siddhanta）,zh-CN
+Vedanga Jyotisha,《吠陀支占星》（Vedanga Jyotisha）,zh-CN
